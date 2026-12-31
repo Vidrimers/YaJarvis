@@ -18,10 +18,10 @@
 .preferences a.on {color:var(--fg);font-weight:620}
 .preferences a .pref-t {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .preferences a.on .ic,.pin-section[aria-pressed=true] {color:var(--acc-ink)}
-/* Кнопки справа в соседних строках одной ширины: края стоят ровно друг под другом. */
+/* РљРЅРѕРїРєРё СЃРїСЂР°РІР° РІ СЃРѕСЃРµРґРЅРёС… СЃС‚СЂРѕРєР°С… РѕРґРЅРѕР№ С€РёСЂРёРЅС‹: РєСЂР°СЏ СЃС‚РѕСЏС‚ СЂРѕРІРЅРѕ РґСЂСѓРі РїРѕРґ РґСЂСѓРіРѕРј. */
 @media (min-width:561px) {
   :is(#view.settings-list) .sec-b .btn.even.even {min-width:152px}
-  /* Список по длине выбранного названия, без пустого места справа от текста, с запасом под стрелку. */
+  /* РЎРїРёСЃРѕРє РїРѕ РґР»РёРЅРµ РІС‹Р±СЂР°РЅРЅРѕРіРѕ РЅР°Р·РІР°РЅРёСЏ, Р±РµР· РїСѓСЃС‚РѕРіРѕ РјРµСЃС‚Р° СЃРїСЂР°РІР° РѕС‚ С‚РµРєСЃС‚Р°, СЃ Р·Р°РїР°СЃРѕРј РїРѕРґ СЃС‚СЂРµР»РєСѓ. */
   :is(#view.settings-list) .sec-b>.f>select.fit.fit {width:auto;min-width:152px;max-width:280px;field-sizing:content;padding-right:34px}
 }
 .menu-edit {display:flex;align-items:center;gap:10px;width:100%;min-height:36px;margin-top:14px;padding:4px 10px;border:0;border-radius:7px;background:none;color:var(--fg2);font:500 13px/1.35 var(--sans);text-align:left;cursor:pointer}
@@ -95,7 +95,7 @@
 .pref-group {min-width:0;padding:18px 0;border-top:1px solid var(--soft-line)}
 .pref-title {margin-bottom:12px}
 :is(#view.settings-list) .pref-title:has(+ .row) {margin-bottom:12px}
-/* Единая строка поиска во всех разделах настроек. */
+/* Р•РґРёРЅР°СЏ СЃС‚СЂРѕРєР° РїРѕРёСЃРєР° РІРѕ РІСЃРµС… СЂР°Р·РґРµР»Р°С… РЅР°СЃС‚СЂРѕРµРє. */
 :is(#view.settings-list) :is(.cat-search,.service-search,.cx-search) {
   display:flex;align-items:center;gap:8px;height:var(--pref-h);min-height:var(--pref-h);padding:0 11px;margin:0;
   border:1px solid var(--line2);border-radius:var(--pref-r);background:var(--field-bg,color-mix(in srgb,var(--fg) 3.5%,transparent));color:var(--fg2)
@@ -107,36 +107,36 @@
 .cat-search .pref-clear:hover {color:var(--fg);background:color-mix(in srgb,var(--fg) 8%,transparent)}
 .cat-search .pref-clear:focus-visible {outline:2px solid var(--acc-ink);outline-offset:1px}
 .cat-search input[type=search]::-webkit-search-cancel-button {-webkit-appearance:none;appearance:none;display:none}
-/* Единая кнопка очистки для всех полей type=search (настройки, каталог, темы, характеры, логи, архив). */
+/* Р•РґРёРЅР°СЏ РєРЅРѕРїРєР° РѕС‡РёСЃС‚РєРё РґР»СЏ РІСЃРµС… РїРѕР»РµР№ type=search (РЅР°СЃС‚СЂРѕР№РєРё, РєР°С‚Р°Р»РѕРі, С‚РµРјС‹, С…Р°СЂР°РєС‚РµСЂС‹, Р»РѕРіРё, Р°СЂС…РёРІ). */
 .pref-clear {display:grid;place-items:center;flex:none;width:24px;height:24px;margin-right:-4px;padding:0;border:0;border-radius:6px;background:none;color:var(--fg2);cursor:pointer}
 .pref-clear:hover {color:var(--fg);background:color-mix(in srgb,var(--fg) 8%,transparent)}
 .pref-clear:focus-visible {outline:2px solid var(--acc-ink);outline-offset:1px}
 input[type=search]::-webkit-search-cancel-button {-webkit-appearance:none;appearance:none;display:none}
 :is(#view.settings-list) .service-search {max-width:440px;margin-bottom:14px}
-/* Строки как в настройках T3 Code: слева название и пояснение, справа элемент управления.
-   Переносится только пояснение; название и элемент управления — в одну строку. */
+/* РЎС‚СЂРѕРєРё РєР°Рє РІ РЅР°СЃС‚СЂРѕР№РєР°С… T3 Code: СЃР»РµРІР° РЅР°Р·РІР°РЅРёРµ Рё РїРѕСЏСЃРЅРµРЅРёРµ, СЃРїСЂР°РІР° СЌР»РµРјРµРЅС‚ СѓРїСЂР°РІР»РµРЅРёСЏ.
+   РџРµСЂРµРЅРѕСЃРёС‚СЃСЏ С‚РѕР»СЊРєРѕ РїРѕСЏСЃРЅРµРЅРёРµ; РЅР°Р·РІР°РЅРёРµ Рё СЌР»РµРјРµРЅС‚ СѓРїСЂР°РІР»РµРЅРёСЏ вЂ” РІ РѕРґРЅСѓ СЃС‚СЂРѕРєСѓ. */
 :is(#view.settings-list) .sec-b>:not(.hidden,.seg):first-child {border-top:0}
-/* Группы как в T3 Code: заголовок снаружи, строки на мягкой скруглённой подложке. */
+/* Р“СЂСѓРїРїС‹ РєР°Рє РІ T3 Code: Р·Р°РіРѕР»РѕРІРѕРє СЃРЅР°СЂСѓР¶Рё, СЃС‚СЂРѕРєРё РЅР° РјСЏРіРєРѕР№ СЃРєСЂСѓРіР»С‘РЅРЅРѕР№ РїРѕРґР»РѕР¶РєРµ. */
 :is(#view.settings-list) .sec>.sec-b:not(:has(.sec)):not(dialog *) {
   background:var(--group-bg,color-mix(in srgb,var(--fg) 2.8%,transparent));border:1px solid color-mix(in srgb,var(--fg) 5%,transparent);
   border-radius:12px;padding:0 18px
 }
 :is(#view.settings-list) .sec>.sec-b:not(:has(>*)) {display:none}
-/* Настройки сервиса внутри страницы плагина: редактор занимает всю ширину группы. */
+/* РќР°СЃС‚СЂРѕР№РєРё СЃРµСЂРІРёСЃР° РІРЅСѓС‚СЂРё СЃС‚СЂР°РЅРёС†С‹ РїР»Р°РіРёРЅР°: СЂРµРґР°РєС‚РѕСЂ Р·Р°РЅРёРјР°РµС‚ РІСЃСЋ С€РёСЂРёРЅСѓ РіСЂСѓРїРїС‹. */
 :is(#view.settings-list) .sec>.sec-b.svc-inline {padding:16px 18px;gap:12px}
 :is(#view.settings-list) .sec-b.svc-inline .cn-about {margin:0;font-size:13.5px;line-height:1.5;color:var(--fg2)}
 :is(#view.settings-list) .sec-b.svc-inline .cn-body {display:grid;gap:12px}
 :is(#view.settings-list) .sec-b.svc-inline .cn-foot {margin-top:4px;padding-top:12px;border-top:1px solid var(--soft-line)}
 :is(#view.settings-list) .sec-b .btn:not(.sm) {min-height:var(--pref-h);border-radius:var(--pref-r);font-size:13.5px}
-/* Многострочные поля плагина: под названием, на всю ширину. */
+/* РњРЅРѕРіРѕСЃС‚СЂРѕС‡РЅС‹Рµ РїРѕР»СЏ РїР»Р°РіРёРЅР°: РїРѕРґ РЅР°Р·РІР°РЅРёРµРј, РЅР° РІСЃСЋ С€РёСЂРёРЅСѓ. */
 :is(#view.settings-list) .sec-b>.f.wide {display:grid;gap:8px}
 :is(#view.settings-list) .sec-b>.f.wide textarea {width:100%;min-height:96px}
 :is(#view.settings-list) .sec-b>:is(.f,.muted,.note,.err,p) {padding-block:11px}
 @media (min-width:861px) {
   :is(#view.settings-list) .sec-b :is(select,input[type=text],input[type=password],input[type=url],input[type=time],input[type=number]) {height:var(--pref-h);min-height:var(--pref-h);border-radius:var(--pref-r);font-size:13.5px}
   :is(#view.settings-list) .sec-b>.f .btn {min-height:var(--pref-h);padding:0 13px;border-radius:var(--pref-r);white-space:nowrap}
-  /* Главный стиль для закреплённых вкладок (?pin) и профилей (/profiles/*) на десктопе. */
-  /* Название уже есть в боковом меню. В шапке оставляем подсказки и элементы управления. */
+  /* Р“Р»Р°РІРЅС‹Р№ СЃС‚РёР»СЊ РґР»СЏ Р·Р°РєСЂРµРїР»С‘РЅРЅС‹С… РІРєР»Р°РґРѕРє (?pin) Рё РїСЂРѕС„РёР»РµР№ (/profiles/*) РЅР° РґРµСЃРєС‚РѕРїРµ. */
+  /* РќР°Р·РІР°РЅРёРµ СѓР¶Рµ РµСЃС‚СЊ РІ Р±РѕРєРѕРІРѕРј РјРµРЅСЋ. Р’ С€Р°РїРєРµ РѕСЃС‚Р°РІР»СЏРµРј РїРѕРґСЃРєР°Р·РєРё Рё СЌР»РµРјРµРЅС‚С‹ СѓРїСЂР°РІР»РµРЅРёСЏ. */
   .pinned-page > .ph:has(> h1:only-child), .pinned-page > .ph h1 {display:none}
   #view.pinned-page > :is(.ph,.sec) {margin-inline:auto}
   #view.pinned-page > .ph .sub {margin-top:0}
@@ -191,7 +191,7 @@ input[type=search]::-webkit-search-cancel-button {-webkit-appearance:none;appear
   :is(#view.settings-list) .sec-b>.f>select {width:var(--pref-ctl)}
   :is(#view.settings-list) .sec-b>.f>.ctl:is(.rng,:has(>input[type=range])) {width:var(--pref-ctl)}
   :is(#view.settings-list) .sec-b>.f>input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=time],[type=file]) {width:var(--pref-ctl)}
-  /* Составные строки (.ctl с input/select + кнопкой) ровняются строго по краю колонки --pref-ctl. */
+  /* РЎРѕСЃС‚Р°РІРЅС‹Рµ СЃС‚СЂРѕРєРё (.ctl СЃ input/select + РєРЅРѕРїРєРѕР№) СЂРѕРІРЅСЏСЋС‚СЃСЏ СЃС‚СЂРѕРіРѕ РїРѕ РєСЂР°СЋ РєРѕР»РѕРЅРєРё --pref-ctl. */
   :is(#view.settings-list) .sec-b>.f>.ctl:has(:is(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=file]),select)):not(.rng) {
     width:var(--pref-ctl);flex-wrap:nowrap;justify-content:flex-end;gap:8px
   }
@@ -202,8 +202,8 @@ input[type=search]::-webkit-search-cancel-button {-webkit-appearance:none;appear
   :is(#view.settings-list) .sec-b>.f>.ctl input[type=time] {flex:1 1 0;min-width:96px;width:0}
   :is(#view.settings-list) .sec-b>.f>.ctl>span:not(.st) {flex:none}
 }
-/* Узкая строка: список и кнопка рядом на всю ширину, а не кнопка отдельной строкой.
-   На телефоне у строк нет контейнера запросов, поэтому то же правило и по ширине экрана. */
+/* РЈР·РєР°СЏ СЃС‚СЂРѕРєР°: СЃРїРёСЃРѕРє Рё РєРЅРѕРїРєР° СЂСЏРґРѕРј РЅР° РІСЃСЋ С€РёСЂРёРЅСѓ, Р° РЅРµ РєРЅРѕРїРєР° РѕС‚РґРµР»СЊРЅРѕР№ СЃС‚СЂРѕРєРѕР№.
+   РќР° С‚РµР»РµС„РѕРЅРµ Сѓ СЃС‚СЂРѕРє РЅРµС‚ РєРѕРЅС‚РµР№РЅРµСЂР° Р·Р°РїСЂРѕСЃРѕРІ, РїРѕСЌС‚РѕРјСѓ С‚Рѕ Р¶Рµ РїСЂР°РІРёР»Рѕ Рё РїРѕ С€РёСЂРёРЅРµ СЌРєСЂР°РЅР°. */
 @media (max-width:860px) {
   :is(#view.settings-list) .sec-b>.f>.ctl:has(>select):has(>.btn) {flex-wrap:nowrap;width:100%;justify-content:stretch}
   :is(#view.settings-list) .sec-b>.f>.ctl:has(>select):has(>.btn)>select {flex:1 1 0;min-width:0;width:0}
