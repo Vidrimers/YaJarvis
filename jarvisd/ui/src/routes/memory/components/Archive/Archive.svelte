@@ -13,6 +13,7 @@
   let { busy, run, onforget } = $props();
   const selected = new SvelteSet();
   let query = $state(lastQuery);
+  let queryInput = $state(null);
   let turns = $state.raw([]);
   let hasMore = $state(false);
   let loading = $state(true);
@@ -111,7 +112,8 @@
   <div class={styles.tools}>
     <label class="cx-search">
       {@html icon("search")}
-      <input type="search" placeholder="Найти в разговорах" value={query} autocomplete="off" aria-label="Поиск по архиву" oninput={search}>
+      <input type="search" placeholder="Найти в разговорах" value={query} autocomplete="off" aria-label="Поиск по архиву" oninput={search} bind:this={queryInput}>
+      {#if query}<button type="button" class="pref-clear" aria-label="Очистить поиск" title="Очистить поиск" onclick={()=>{query="";queryInput.value="";search({currentTarget:queryInput});queryInput.focus()}}>{@html icon("x")}</button>{/if}
     </label>
     {#if selected.size}
       <button class="btn danger" type="button" disabled={busy} onclick={forgetSelected}>

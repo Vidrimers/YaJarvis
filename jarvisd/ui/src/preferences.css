@@ -107,6 +107,11 @@
 .cat-search .pref-clear:hover {color:var(--fg);background:color-mix(in srgb,var(--fg) 8%,transparent)}
 .cat-search .pref-clear:focus-visible {outline:2px solid var(--acc-ink);outline-offset:1px}
 .cat-search input[type=search]::-webkit-search-cancel-button {-webkit-appearance:none;appearance:none;display:none}
+/* Единая кнопка очистки для всех полей type=search (настройки, каталог, темы, характеры, логи, архив). */
+.pref-clear {display:grid;place-items:center;flex:none;width:24px;height:24px;margin-right:-4px;padding:0;border:0;border-radius:6px;background:none;color:var(--fg2);cursor:pointer}
+.pref-clear:hover {color:var(--fg);background:color-mix(in srgb,var(--fg) 8%,transparent)}
+.pref-clear:focus-visible {outline:2px solid var(--acc-ink);outline-offset:1px}
+input[type=search]::-webkit-search-cancel-button {-webkit-appearance:none;appearance:none;display:none}
 :is(#view.settings-list) .service-search {max-width:440px;margin-bottom:14px}
 /* Строки как в настройках T3 Code: слева название и пояснение, справа элемент управления.
    Переносится только пояснение; название и элемент управления — в одну строку. */

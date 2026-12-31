@@ -18,6 +18,7 @@
 
   let source = $state(preferences.source);
   let query = $state(preferences.query);
+  let queryInput = $state(null);
   let autoRefresh = $state(preferences.autoRefresh);
   let lines = $state.raw([]);
   let entries = $derived(lines.map(parseLogLine));
@@ -228,7 +229,8 @@
   <div class={styles.toolbar}>
     <label class={styles.search}>
       {@html icon("search")}
-      <input type="search" aria-label="Найти в логе" placeholder="Найти в логе" value={query} oninput={search} autocomplete="off">
+      <input type="search" aria-label="Найти в логе" placeholder="Найти в логе" value={query} oninput={search} autocomplete="off" bind:this={queryInput}>
+      {#if query}<button type="button" class="pref-clear" aria-label="Очистить поиск" title="Очистить поиск" onclick={()=>{query="";queryInput.value="";search({currentTarget:queryInput});queryInput.focus()}}>{@html icon("x")}</button>{/if}
     </label>
     <label class="sw">
       <input type="checkbox" checked={autoRefresh} onchange={changeAutoRefresh}>
